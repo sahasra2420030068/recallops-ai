@@ -358,24 +358,8 @@ export const IncidentDetailPage: React.FC = () => {
               >
                 <RefreshCw className={`h-3.5 w-3.5 ${busy === 'inv' ? 'animate-spin' : ''}`} /> Run AI Investigation
               </button>
-              <button
-                type="button"
-                onClick={handleCallResponder}
-                disabled={busy === 'call'}
-                className="inline-flex items-center gap-1 rounded-lg border border-gray-200 bg-white px-3 py-1.5 font-medium text-gray-800 hover:bg-gray-50 disabled:opacity-50"
-              >
-                <PhoneCall className="h-3.5 w-3.5 text-[#6d55bd]" /> {busy === 'call' ? 'Calling...' : 'Call Responder'}
-              </button>
-              <button
-                type="button"
-                onClick={async () => {
-                  await api.post(`/incidents/${inc.id}/classify`, { is_simulation: !inc.is_simulation });
-                  await load();
-                }}
-                className="rounded-lg border border-gray-200 px-2.5 py-1.5 text-[11px] text-gray-600 hover:bg-gray-50"
-              >
-                {inc.is_simulation ? 'Mark Production' : 'Mark Simulation'}
-              </button>
+              
+              
             </div>
           )}
         </div>

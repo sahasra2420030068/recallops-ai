@@ -332,7 +332,6 @@ export const AlertsPage: React.FC = () => {
                           <button type="button" onClick={() => api.post(`/alerts/${a.id}/acknowledge`).then(loadAlerts)} className="rounded border border-gray-200 px-2 py-1 hover:bg-gray-100">Ack</button>
                           <button type="button" onClick={() => api.post(`/alerts/${a.id}/resolve`).then(loadAlerts)} className="rounded border border-gray-200 px-2 py-1 hover:bg-gray-100">Resolve</button>
                           <button type="button" onClick={() => handlePageResponder(a.id)} className="rounded border border-amber-200 bg-amber-50 px-2 py-1 text-amber-800 hover:bg-amber-100">Start Paging</button>
-                          <button type="button" onClick={() => handleCallResponder(a.id)} className="rounded border border-gray-200 bg-white px-2 py-1 text-gray-700 hover:bg-gray-100">Call Responder</button>
                           <button type="button" onClick={() => handleConvert(a.id)} className="rounded bg-[#6d55bd] px-2 py-1 font-medium text-white hover:bg-[#4a3e8a]">
                             {a.incident_id ? 'Open Incident' : 'Convert to Incident'}
                           </button>

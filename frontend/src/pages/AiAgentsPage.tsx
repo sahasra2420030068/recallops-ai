@@ -141,13 +141,12 @@ export const AiAgentsPage: React.FC = () => {
 
       {/* Integration Status Cards (Honest) */}
       {status && (
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {[
             { title: 'Vectorize Hindsight', info: status.hindsight },
             { title: 'Groq LLM', info: status.groq },
             { title: 'Sentry Monitoring', info: status.sentry },
             ...(status.otel ? [{ title: 'OpenTelemetry', info: status.otel }] : []),
-            ...(bandStatus ? [{ title: 'Band AI Desktop', info: bandStatus }] : []),
           ].map((item) => (
             <div key={item.title} className="rounded-xl border border-gray-200 bg-white p-4 text-xs">
               <div className="flex items-center justify-between">

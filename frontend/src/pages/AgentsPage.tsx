@@ -66,13 +66,7 @@ export const AgentsPage: React.FC<AgentsPageProps> = ({ onOpenTriggerModal }) =>
             >
               Open Incident Console <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
-            <button
-              type="button"
-              onClick={onOpenTriggerModal}
-              className="inline-flex items-center gap-2 rounded-full border border-white/40 bg-white/15 px-6 py-3 text-sm font-semibold text-white backdrop-blur-md hover:bg-white/25 transition-colors"
-            >
-              Simulate Sentry Alert
-            </button>
+            
           </div>
 
           <HeroCascade />
